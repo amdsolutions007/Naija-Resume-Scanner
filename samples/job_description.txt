@@ -1,0 +1,61 @@
+Job Title: Full-Stack Developer (React + Python)
+
+Company: TechHub Lagos
+Location: Yaba, Lagos (Hybrid)
+Salary: ₦300,000 - ₦500,000/month
+
+Job Description:
+
+We are looking for a talented Full-Stack Developer to join our growing team. The ideal candidate will have strong experience in React, Python, and modern web development practices.
+
+Key Responsibilities:
+• Develop and maintain web applications using React and Python
+• Build RESTful APIs with Django or Flask
+• Write clean, maintainable code
+• Collaborate with cross-functional teams (designers, product managers)
+• Participate in code reviews and sprint planning
+• Deploy applications to AWS cloud infrastructure
+• Troubleshoot and debug production issues
+
+Required Skills:
+• React (2+ years experience)
+• Python (Django or Flask)
+• JavaScript, HTML, CSS
+• Git version control
+• RESTful API design
+• MySQL or PostgreSQL database
+• Agile/Scrum methodology
+
+Nice to Have:
+• Node.js and Express
+• Docker and Kubernetes
+• AWS (EC2, S3, Lambda)
+• TypeScript
+• Redis caching
+• CI/CD pipelines (Jenkins, GitHub Actions)
+• Unit testing (Jest, Pytest)
+
+Qualifications:
+• Bachelor's degree in Computer Science or related field
+• 2+ years of professional software development experience
+• Strong problem-solving skills
+• Excellent communication skills
+• Ability to work independently and in teams
+• Portfolio of previous projects
+
+What We Offer:
+• Competitive salary (₦300k - ₦500k/month)
+• Health insurance
+• Remote work flexibility (hybrid model)
+• Professional development opportunities
+• Modern office in Yaba tech hub
+• Startup equity options
+
+How to Apply:
+Send your resume and portfolio to careers@techhublagos.com
+Subject: Full-Stack Developer Application
+
+About TechHub Lagos:
+We're a fast-growing tech startup building innovative solutions for the African market. Our team of 50+ engineers, designers, and product managers work on cutting-edge projects that impact millions of users across Nigeria and beyond.
+
+We value diversity, creativity, and continuous learning. Join us to build the future of African tech!
